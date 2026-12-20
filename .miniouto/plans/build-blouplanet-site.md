@@ -152,9 +152,9 @@ for the workerd binary) — the static files stay usable via any static server.
 - The English of the five MicroMixer descriptions, the four Software descriptions and the two
   dataset descriptions is my translation of the user's Korean wording; the user may want
   different phrasing.
-- [ ] S16 publish, authorized by the user on 2026-12-20: `LICENSE` (Apache-2.0), README License
-  section, one commit, public GitHub repository `llaa33219/blouplanet-web`. In progress; not
-  deployed to Cloudflare.
+- [x] S16 publish, authorized by the user on 2026-12-20: `LICENSE` (Apache-2.0), README License
+  section, commit `da76c46`, public GitHub repository `llaa33219/blouplanet-web`. Done; GitHub
+  reports the license as Apache-2.0. Not deployed to Cloudflare.
 - Inter loads from Google Fonts; not self-hosted.
 - Checked in headless Chromium only; Firefox and Safari were not checked.
 - No channel URL breaks inside a `/` segment at any width checked, from 320px to 1440px
