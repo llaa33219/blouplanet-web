@@ -1,0 +1,330 @@
+{
+  "site": {
+    "name": "BLOUplanet",
+    "logo": {
+      "src": "/images/image1.svg",
+      "alt": "BLOUplanet — Tiny models change the world."
+    }
+  },
+  "categories": [
+    {
+      "id": "models",
+      "label": "Models"
+    },
+    {
+      "id": "software",
+      "label": "Software"
+    },
+    {
+      "id": "datasets",
+      "label": "Datasets"
+    }
+  ],
+  "channels": [
+    {
+      "title": "GitHub",
+      "url": "https://github.com/llaa33219",
+      "icon": "/assets/icons/github.svg",
+      "bg": "--fp-dark",
+      "fg": "--fp-white"
+    },
+    {
+      "title": "Hugging Face",
+      "url": "https://huggingface.co/llaa33219",
+      "icon": "/assets/icons/huggingface.svg",
+      "bg": "--fp-yellow",
+      "fg": "--fp-dark-ultra-deep"
+    },
+    {
+      "title": "Bluesky",
+      "url": "https://bsky.app/profile/llaa33219.bsky.social",
+      "icon": "/assets/icons/bluesky.svg",
+      "bg": "--fp-blue-logo-sky",
+      "fg": "--fp-dark-ultra-deep"
+    },
+    {
+      "title": "X",
+      "url": "https://x.com/llaa33219",
+      "icon": "/assets/icons/x.svg",
+      "bg": "--fp-dark-ultra-deep",
+      "fg": "--fp-white"
+    }
+  ],
+  "projects": [
+    {
+      "id": "cwem-kan",
+      "category": "models",
+      "featured": true,
+      "name": "CWEM-KAN",
+      "description": "Chebyshev Wavelet Evaluation Matrix Kolmogorov-Arnold Network",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/llaa33219/cwem-kan"
+        },
+        {
+          "label": "Hugging Face (EN)",
+          "url": "https://huggingface.co/collections/llaa33219/cwem-kan-lm-en"
+        },
+        {
+          "label": "Hugging Face (KO)",
+          "url": "https://huggingface.co/collections/llaa33219/cwem-kan-lm-ko"
+        }
+      ]
+    },
+    {
+      "id": "wskan",
+      "category": "models",
+      "featured": true,
+      "name": "WSKAN",
+      "description": "Wavelet-like State-Space KAN",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/llaa33219/wskan"
+        },
+        {
+          "label": "Hugging Face",
+          "url": "https://huggingface.co/collections/llaa33219/wskan"
+        }
+      ]
+    },
+    {
+      "id": "micromixer-5",
+      "category": "models",
+      "featured": false,
+      "name": "MicroMixer-5",
+      "description": "The version that showed every approach to improving performance, while keeping what makes MicroMixer distinctive, had been exhausted.",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/llaa33219/MicroMixer-5"
+        }
+      ]
+    },
+    {
+      "id": "micromixer-4",
+      "category": "models",
+      "featured": true,
+      "name": "MicroMixer-4",
+      "description": "CCD-Mixer: content-gated mixture of shared-weight dilated convolutions. Effectively the last version of MicroMixer.",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/llaa33219/MicroMixer-4"
+        },
+        {
+          "label": "Hugging Face",
+          "url": "https://huggingface.co/collections/llaa33219/micromixer-4"
+        }
+      ]
+    },
+    {
+      "id": "micromixer-3",
+      "category": "models",
+      "featured": false,
+      "name": "MicroMixer-3",
+      "description": "Factorized State-Content MLP-Mixer",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/llaa33219/MicroMixer-3"
+        },
+        {
+          "label": "Hugging Face",
+          "url": "https://huggingface.co/collections/llaa33219/micromixer-3"
+        }
+      ]
+    },
+    {
+      "id": "micromixer-2",
+      "category": "models",
+      "featured": false,
+      "name": "MicroMixer-2",
+      "description": "The second attempt at an MLP-Mixer based language model, and the first version to succeed at dialogue training.",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/llaa33219/MicroMixer-2"
+        },
+        {
+          "label": "Hugging Face",
+          "url": "https://huggingface.co/collections/llaa33219/micromixer-2"
+        }
+      ]
+    },
+    {
+      "id": "micromixer-1",
+      "category": "models",
+      "featured": false,
+      "name": "MicroMixer-1",
+      "description": "The first attempt at an MLP-Mixer based language model - Attention-free, MLP-only, Byte-level LM",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/llaa33219/MicroMixer-1"
+        },
+        {
+          "label": "Hugging Face",
+          "url": "https://huggingface.co/collections/llaa33219/micromixer-1"
+        }
+      ]
+    },
+    {
+      "id": "rwe-tools",
+      "category": "software",
+      "featured": false,
+      "name": "rwe-tools",
+      "description": "Fast hex-line-numbered file read, write, and edit CLI",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/llaa33219/read-write-edit-tools"
+        }
+      ]
+    },
+    {
+      "id": "modelslist",
+      "category": "software",
+      "featured": true,
+      "name": "Modelslist",
+      "description": "A list of AI providers and models",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/llaa33219/ModelsList"
+        }
+      ]
+    },
+    {
+      "id": "sponge-os",
+      "category": "software",
+      "featured": false,
+      "name": "sponge os",
+      "description": "A microkernel-based OS focused on user convenience",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/llaa33219/sponge-os"
+        }
+      ]
+    },
+    {
+      "id": "miniouto",
+      "category": "software",
+      "featured": true,
+      "name": "miniouto",
+      "description": "A minimal, file-driven CLI agent harness built on coreouto.",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/llaa33219/miniouto"
+        }
+      ]
+    },
+    {
+      "id": "coreouto",
+      "category": "software",
+      "featured": false,
+      "name": "coreouto",
+      "description": "A minimal, extensible agent library for Python.",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/llaa33219/coreouto"
+        }
+      ]
+    },
+    {
+      "id": "outo-models",
+      "category": "software",
+      "featured": true,
+      "name": "outo-models",
+      "description": "A fully open-source, self-hostable model hub server",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/llaa33219/outo-models"
+        }
+      ]
+    },
+    {
+      "id": "outo-llms",
+      "category": "software",
+      "featured": true,
+      "name": "outo-llms",
+      "description": "Deploy local LLMs behind your own managed API server - vLLM or llama.cpp in isolated environments, API keys, workspaces, usage tracking",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/llaa33219/outo-llms"
+        }
+      ]
+    },
+    {
+      "id": "py-vwayland",
+      "category": "software",
+      "featured": true,
+      "name": "py-Vwayland",
+      "description": "A Python library that lets you open and control a virtual Wayland display",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/llaa33219/py-Vwayland"
+        }
+      ]
+    },
+    {
+      "id": "evogym-labs",
+      "category": "software",
+      "featured": false,
+      "name": "evogym-labs",
+      "description": "A Rust-based package for controlling evogym and running experiments easily through a GUI",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/llaa33219/evogym-labs"
+        }
+      ]
+    },
+    {
+      "id": "outonote",
+      "category": "software",
+      "featured": false,
+      "name": "outonote",
+      "description": "A plain-markdown memory system for AI agents.",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/llaa33219/outonote"
+        }
+      ]
+    },
+    {
+      "id": "small-qa-en-10k",
+      "category": "datasets",
+      "featured": true,
+      "name": "small-qa-en-10k",
+      "description": "A 10x expansion of small-qa-en-1k",
+      "links": [
+        {
+          "label": "Hugging Face",
+          "url": "https://huggingface.co/datasets/llaa33219/small-qa-en-10k"
+        }
+      ]
+    },
+    {
+      "id": "small-qa-en-1k",
+      "category": "datasets",
+      "featured": true,
+      "name": "small-qa-en-1k",
+      "description": "A simple question-and-answer dataset for training very small models",
+      "links": [
+        {
+          "label": "Hugging Face",
+          "url": "https://huggingface.co/datasets/llaa33219/small-qa-en-1k"
+        }
+      ]
+    }
+  ]
+}

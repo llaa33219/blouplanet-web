@@ -1,0 +1,15 @@
+{
+  "name": "blouplanet-web",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/build.mjs && wrangler dev",
+    "deploy": "node scripts/build.mjs && wrangler deploy",
+    "check": "node scripts/build.mjs && python3 scripts/verify-site.py",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "wrangler": "^4.173.1"
+  }
+}
