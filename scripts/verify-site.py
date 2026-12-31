@@ -77,7 +77,7 @@ def run():
     for channel in channels:
         if not channel.get("icon"):
             fail(f"channel {channel['title']} must have a non-empty icon")
-    channel_tokens = {"--fp-dark", "--fp-dark-ultra-deep", "--fp-white", "--fp-yellow", "--fp-blue-logo-sky"}
+    channel_tokens = {"--fp-dark", "--fp-dark-ultra-deep", "--fp-white", "--fp-yellow", "--fp-blue-logo-sky", "--bp-brand-gitlab"}
     for channel in channels:
         for key in ("bg", "fg"):
             if channel.get(key) not in channel_tokens:

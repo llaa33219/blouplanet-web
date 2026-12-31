@@ -29,6 +29,13 @@
       "fg": "--fp-white"
     },
     {
+      "title": "GitLab",
+      "url": "https://gitlab.com/llaa33219",
+      "icon": "/assets/icons/gitlab.svg",
+      "bg": "--bp-brand-gitlab",
+      "fg": "--fp-white"
+    },
+    {
       "title": "Hugging Face",
       "url": "https://huggingface.co/llaa33219",
       "icon": "/assets/icons/huggingface.svg",
@@ -63,6 +70,10 @@
           "url": "https://github.com/llaa33219/cwem-kan"
         },
         {
+          "label": "GitLab",
+          "url": "https://gitlab.com/llaa33219/cwem-kan"
+        },
+        {
           "label": "Hugging Face (EN)",
           "url": "https://huggingface.co/collections/llaa33219/cwem-kan-lm-en"
         },
@@ -84,6 +95,10 @@
           "url": "https://github.com/llaa33219/wskan"
         },
         {
+          "label": "GitLab",
+          "url": "https://gitlab.com/llaa33219/wskan"
+        },
+        {
           "label": "Hugging Face",
           "url": "https://huggingface.co/collections/llaa33219/wskan"
         }
@@ -99,6 +114,10 @@
         {
           "label": "GitHub",
           "url": "https://github.com/llaa33219/MicroMixer-5"
+        },
+        {
+          "label": "GitLab",
+          "url": "https://gitlab.com/llaa33219/MicroMixer-5"
         }
       ]
     },
@@ -112,6 +131,10 @@
         {
           "label": "GitHub",
           "url": "https://github.com/llaa33219/MicroMixer-4"
+        },
+        {
+          "label": "GitLab",
+          "url": "https://gitlab.com/llaa33219/MicroMixer-4"
         },
         {
           "label": "Hugging Face",
@@ -131,6 +154,10 @@
           "url": "https://github.com/llaa33219/MicroMixer-3"
         },
         {
+          "label": "GitLab",
+          "url": "https://gitlab.com/llaa33219/MicroMixer-3"
+        },
+        {
           "label": "Hugging Face",
           "url": "https://huggingface.co/collections/llaa33219/micromixer-3"
         }
@@ -146,6 +173,10 @@
         {
           "label": "GitHub",
           "url": "https://github.com/llaa33219/MicroMixer-2"
+        },
+        {
+          "label": "GitLab",
+          "url": "https://gitlab.com/llaa33219/MicroMixer-2"
         },
         {
           "label": "Hugging Face",
@@ -165,6 +196,10 @@
           "url": "https://github.com/llaa33219/MicroMixer-1"
         },
         {
+          "label": "GitLab",
+          "url": "https://gitlab.com/llaa33219/MicroMixer-1"
+        },
+        {
           "label": "Hugging Face",
           "url": "https://huggingface.co/collections/llaa33219/micromixer-1"
         }
@@ -180,6 +215,10 @@
         {
           "label": "GitHub",
           "url": "https://github.com/llaa33219/read-write-edit-tools"
+        },
+        {
+          "label": "GitLab",
+          "url": "https://gitlab.com/llaa33219/read-write-edit-tools"
         }
       ]
     },
@@ -193,6 +232,10 @@
         {
           "label": "GitHub",
           "url": "https://github.com/llaa33219/ModelsList"
+        },
+        {
+          "label": "GitLab",
+          "url": "https://gitlab.com/llaa33219/ModelsList"
         }
       ]
     },
@@ -219,6 +262,10 @@
         {
           "label": "GitHub",
           "url": "https://github.com/llaa33219/miniouto"
+        },
+        {
+          "label": "GitLab",
+          "url": "https://gitlab.com/llaa33219/miniouto"
         }
       ]
     },
@@ -232,6 +279,10 @@
         {
           "label": "GitHub",
           "url": "https://github.com/llaa33219/coreouto"
+        },
+        {
+          "label": "GitLab",
+          "url": "https://gitlab.com/llaa33219/coreouto"
         }
       ]
     },
@@ -245,6 +296,10 @@
         {
           "label": "GitHub",
           "url": "https://github.com/llaa33219/outo-models"
+        },
+        {
+          "label": "GitLab",
+          "url": "https://gitlab.com/llaa33219/outo-models"
         }
       ]
     },
@@ -258,6 +313,10 @@
         {
           "label": "GitHub",
           "url": "https://github.com/llaa33219/outo-llms"
+        },
+        {
+          "label": "GitLab",
+          "url": "https://gitlab.com/llaa33219/outo-llms"
         }
       ]
     },
@@ -271,6 +330,10 @@
         {
           "label": "GitHub",
           "url": "https://github.com/llaa33219/py-Vwayland"
+        },
+        {
+          "label": "GitLab",
+          "url": "https://gitlab.com/llaa33219/py-Vwayland"
         }
       ]
     },
@@ -284,6 +347,10 @@
         {
           "label": "GitHub",
           "url": "https://github.com/llaa33219/evogym-labs"
+        },
+        {
+          "label": "GitLab",
+          "url": "https://gitlab.com/llaa33219/evogym-labs"
         }
       ]
     },
@@ -297,6 +364,10 @@
         {
           "label": "GitHub",
           "url": "https://github.com/llaa33219/outonote"
+        },
+        {
+          "label": "GitLab",
+          "url": "https://gitlab.com/llaa33219/outonote"
         }
       ]
     },

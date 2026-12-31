@@ -55,6 +55,30 @@ featured selection, analytics, i18n beyond the Korean copy.
 6. Home selection by per-project `featured` flag, showcase block removed, URL wrap
    instead of ellipsis, logo blend. Verify: `python3 scripts/verify-site.py`, browser.
    — done (editor f1f931); the verifier reads the category labels from the data file
+7. Add a `GitLab` link to every project that has a public GitLab counterpart (16 of 17
+   GitHub-linked projects; `sponge-os` has none). Verify: `npm run check`, `npm test`,
+   and every new URL answers 200 on gitlab.com. — done (editor 6ae3a9)
+8. Add GitLab to the official channels: `public/assets/icons/gitlab.svg` [new], one channel
+   entry in `data/projects.json`, and a 5-column `.bp-channels` grid. Verify: `npm run
+   check`, `npm test`, browser screenshots at 1440 / 1280 / 1200 / 1100 / 1024 / 390.
+   — done (editor eb5368)
+9. Update `README.md` for the GitLab channel and the per-project `GitLab` links.
+   Verify: `npm run check` still passes (README is not generated). — done (editor eb5368)
+10. Paint the GitLab channel tile GitLab orange: `public/assets/css/brands.css` [new]
+   with `--bp-brand-gitlab: #fc6d26`, that one token added to the channel `bg`/`fg`
+   whitelist in `scripts/build.mjs` and `scripts/verify-site.py`, the GitLab channel
+   `bg` switched to it in `data/projects.json`, and `brands.css` linked last in the
+   generated `<head>`. Verify: `npm run check`, `npm test`, a screenshot at 1440 showing
+   the orange tile. — done (editor 8a7ac0); the parent sampled the tile at `#FC6D26`
+11. White foreground on the GitLab tile, by the user's instruction: the channel `fg` in
+   `data/projects.json` goes from `--fp-dark-ultra-deep` to `--fp-white`, and the README
+   brand bullet follows. Verify: `npm run build`, `npm run check`, `npm test`, and a
+   screenshot at 1440 showing white text on the orange tile. — done by the parent
+12. Stop the channel URL breaking mid-segment between 1025px and 1240px: `scripts/build.mjs`
+   adds a `<wbr>` after every `.` as well as after every `/` in the `bp-channel__url` span.
+   Verify: `npm run build`, `npm run check`, `npm test`, screenshots at 1025 / 1050 / 1100 /
+   1150 / 1220 / 1240 / 1260 / 390 with every URL line ending at a `/` or a `.`.
+   — done (editor 4eea2d)
 
 ## Decisions
 - Workers Static Assets (no bundler) over a framework: the design system is plain
@@ -78,6 +102,31 @@ featured selection, analytics, i18n beyond the Korean copy.
   painted in the foreground colour: GitHub `--fp-dark`, Hugging Face `--fp-yellow`, Bluesky
   `--fp-blue-logo-sky`, X `--fp-dark-ultra-deep`. Icons are simple-icons 16.41.0 (CC0-1.0) in
   `public/assets/icons/`. The URL wraps after a `/` (`<wbr>` + `overflow-wrap: break-word`).
+- GitLab joins the official channels right after GitHub, because the project links list
+  GitLab directly after GitHub.
+- GitLab tile colour: the user rejected BLP White on 2026-12-31 and asked for the GitLab
+  orange. The BLP palette has no orange token (`--fp-bg-orange` and `--fp-paper-orange`
+  are near-white tints), `public/assets/css/site.css` may not contain hex, and
+  `public/assets/css/tokens.css` is vendored byte-identical from
+  `/home/luke/flatplanet-design`. So the orange lives in a new site-owned stylesheet,
+  `public/assets/css/brands.css`, holding only third-party brand colours, linked last in
+  the generated `<head>`. `data/projects.json` keeps naming tokens: the GitLab channel
+  `bg` is `--bp-brand-gitlab` (`#fc6d26`) and its `fg` is `--fp-white`, both by the
+  user's explicit instruction on 2026-12-31 (orange tile, white text). The three GitLab
+  brand oranges are `#e24329`, `#fc6d26`, `#fca326` (read from the GitLab logo file and
+  `design.gitlab.com`); the tile uses the middle one. Contrast of `#fefeff` on `#fc6d26`
+  is 2.83:1, below WCAG AA 4.5:1 for normal text — reported to the user, who chose the
+  brand look over the ratio.
+  `scripts/build.mjs` and `scripts/verify-site.py` accept `--bp-brand-gitlab` in the
+  channel `bg` whitelist; the hex ban in `verify-site.py` keeps its scope to `site.css`
+  (that rule is about FlatPlanet surfaces, not third-party brand marks).
+- The channel row goes from 4 to 5 columns so the fifth tile does not wrap onto a row of
+  its own at 1025px and wider. The 2-column (<=1024px) and 1-column (<=560px) breakpoints
+  stay as they are; the last row is then short by one tile, which is normal grid flow.
+- `public/assets/icons/gitlab.svg` is the simple-icons 16.41.0 GitLab mark, byte-identical
+  to the other icons in shape (one `viewBox`, one `<path>`), so `scripts/build.mjs` can
+  inline it without any change to the generator. The mark is painted in the channel
+  foreground colour, so on the orange tile it reads as a dark tanuki.
 - The small overline labels (`fp-kicker`) are gone from every page at the user request; only
   the large headings remain.
 - The intro copy was removed at the user's request: not in the hero, not in the data file,
@@ -147,6 +196,18 @@ for the workerd binary) — the static files stay usable via any static server.
       navigation that fits 320px (editor d95a20)
 - [x] S15 both datasets set `featured` so Latest Projects shows them too, done by the parent
       (two `featured` values in `data/projects.json` and one README sentence)
+- [x] S17 per-project GitLab links (editor 6ae3a9): 16 `GitLab` entries in
+      `data/projects.json`, regenerated pages; verified by the parent
+- [x] S18 GitLab official channel + 5-column grid + README (editor eb5368); verified by the
+      parent with headless Firefox at 1440 / 1280 / 1200 / 1100 / 1024 / 390
+- [x] S19 GitLab orange tile (editor 8a7ac0): `public/assets/css/brands.css` [new] with
+      `--bp-brand-gitlab: #fc6d26`, linked last in the generated `<head>`; the token added
+      to the channel `bg` whitelist in `scripts/build.mjs` and `scripts/verify-site.py`;
+      the parent sampled the rendered tile at `#FC6D26` at 1440 and 1100, other four tiles
+      unchanged (`#00193D`, `#FFEA00`, `#00AFFF`, `#000309`)
+- [x] S20 white foreground on the GitLab tile, by the user's instruction (parent): channel
+      `fg` `--fp-dark-ultra-deep` -> `--fp-white`, README brand bullet follows; the parent
+      confirmed white text on the orange tile at 1440
 
 ## Pending (feedback round)
 - The English of the five MicroMixer descriptions, the four Software descriptions and the two
@@ -157,10 +218,15 @@ for the workerd binary) — the static files stay usable via any static server.
   reports the license as Apache-2.0. Not deployed to Cloudflare.
 - Inter loads from Google Fonts; not self-hosted.
 - Checked in headless Chromium only; Firefox and Safari were not checked.
-- No channel URL breaks inside a `/` segment at any width checked, from 320px to 1440px
-  (every width from 1025px to 1110px, the narrowest 4-column band, was checked one by one).
-- A `wrangler dev` server is listening on 127.0.0.1:8787 that this session did not start
-  (it serves the current `public/`); it was left running.
+- [x] The mid-segment channel URL break between 1025px and 1240px is fixed (editor 4eea2d):
+  `scripts/build.mjs` now adds a `<wbr>` after every `.` as well as after every `/`, so the
+  longest unbreakable unit drops from 21 characters (`llaa33219.bsky.social`) to 11
+  (`huggingface`). The parent re-checked 1025 / 1050 / 1100 / 1150 / 1220 / 1240 / 1260 /
+  1440 / 390 px: every URL line now ends at a `/` or a `.`. At 1025-1050px the Bluesky URL
+  takes four lines and the Hugging Face title wraps to two; that is the tile's height
+  growing, not a break inside a segment.
+- No `wrangler dev` server is listening on 127.0.0.1:8787 any more (checked 2026-12-31,
+  connection refused). The static files stay usable via any static server.
 - The favicon is 64x64 and 2.2 KB, still with the opaque near-black background of the source, so
   a tab in light mode shows a dark square. A transparent background would need a source with
   transparency; the source PNG is fully opaque.

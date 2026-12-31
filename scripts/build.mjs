@@ -33,6 +33,7 @@ const CHANNEL_COLOR_TOKENS = new Set([
   "--fp-white",
   "--fp-yellow",
   "--fp-blue-logo-sky",
+  "--bp-brand-gitlab",
 ]);
 
 function renderChannelIcon(iconPath) {
@@ -149,6 +150,7 @@ function renderHead(title) {
     <link rel="stylesheet" href="/assets/css/components.css">
     <link rel="stylesheet" href="/assets/css/components-2.css">
     <link rel="stylesheet" href="/assets/css/site.css">
+    <link rel="stylesheet" href="/assets/css/brands.css">
   </head>`;
 }
 
@@ -172,7 +174,7 @@ function renderHome() {
         ${renderChannelIcon(channel.icon)}
         <span class="bp-channel__text">
           <span class="bp-channel__title">${escapeHtml(channel.title)}</span>
-          <span class="bp-channel__url">${escapeHtml(channelUrlText(channel.url)).replaceAll("/", "/<wbr>")}</span>
+          <span class="bp-channel__url">${escapeHtml(channelUrlText(channel.url)).replaceAll("/", "/<wbr>").replaceAll(".", ".<wbr>")}</span>
         </span>
       </a>`).join("\n");
 

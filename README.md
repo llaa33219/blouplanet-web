@@ -16,6 +16,9 @@ To use another port, run `npx wrangler dev --port 8787`.
 
 - Every official channel, category and project lives in `data/projects.json`.
 - Each official channel sets its button colour with `bg` and `fg` palette tokens, and names an icon SVG under `public/assets/icons/` that the build inlines into the page.
+- Third-party brand colours that are not in the FlatPlanet palette live in `public/assets/css/brands.css`, which the build links last. GitLab uses `--bp-brand-gitlab` (`#fc6d26`) with a `--fp-white` foreground.
+- The official channels are GitHub, GitLab, Hugging Face, Bluesky and X.
+- A project lists a `GitLab` link next to its `GitHub` link only where the project also exists on GitLab under the same name; `sponge-os` has no GitLab counterpart.
 - Only projects with `featured` set to `true` appear in Latest Projects on the home page; `false` or missing shows them on the Models / Software / Datasets pages only. 10 of 19 are `true` right now.
 - Project links must start with `https://`, and `category` must be an `id` listed in `categories`.
 - Rebuild and check after editing.
